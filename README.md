@@ -1,6 +1,6 @@
 # PORTFOLIO-WEBSITE
 A personal portfolio website built with HTML only, showcasing my projects and skills with a focus on accessibility, SEO and ease of use.
-# [Your Name]: Portfolio Website
+# SEAN KIPROP: Portfolio Website
 
 A personal portfolio built with HTML only, showcasing my projects and skills to recruiters, collaborators and other visitors.
 
@@ -21,7 +21,7 @@ A personal portfolio built with HTML only, showcasing my projects and skills to 
 
 ## About
 
-I am [your role, e.g. a student or junior developer] interested in [your focus area]. This site introduces my work and gives visitors an easy way to contact me.
+I am Sean Kiprop an AI native Software Engineer interested in building modern applications that solves real world problems. This site introduces my work and gives visitors an easy way to contact me.
 
 ## Features
 
@@ -82,10 +82,10 @@ The site can be hosted with GitHub Pages:
 
 - Add CSS for visual design and responsive layout
 - Add more projects and short case studies
-- [Your own idea]
+- Add functionality to the website
 
 ## Contact
 
-- **Email:** [your email]
-- **LinkedIn:** [profile link]
-- **GitHub:** [profile link]
+- **Email:** seanp1521@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/sean-kiprop-3468363a5/
+- **GitHub:** https://github.com/sean254-lgtm
